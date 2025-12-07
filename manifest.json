@@ -1,0 +1,4172 @@
+{
+  "homepages": [],
+  "source_base_path": "/home/runner/work/easypost-csharp/easypost-csharp/docs",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.BetaClient.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.BetaClient.html",
+          "hash": "f/dbHRXpJo9tOcYuyN13WKsqp9gpcgKy6kt/Nv4ZjmU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Client.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Client.html",
+          "hash": "q0Sf4Brs6cfIl9eZ+uCA7f3dtX9lwRAAbAcdm5ZvpR8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.ClientConfiguration.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.ClientConfiguration.html",
+          "hash": "TWgS9QHfm9NwruWTdG6lyjjXQ4qCqfEH8CGCt523ny0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Constants.CarrierAccounts.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Constants.CarrierAccounts.html",
+          "hash": "nCEg0+DUEsdwBVmJ+k81ghkSgys2UfxWtbDMo292tHc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Constants.ErrorMessages.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Constants.ErrorMessages.html",
+          "hash": "EUssg/pQp1j3S6K459Gti9TUylqJSHoHq1n4DjQNYwg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Constants.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Constants.html",
+          "hash": "wKhm+eNYxX+cw7aZTqVpHH0xQOfqZngWuC5Xt8yu13Y="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.ApiError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.ApiError.html",
+          "hash": "t1nYc9y43Gf0nFeHvnujgoPt37/o8btK7H5i4mehXKE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.BadRequestError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.BadRequestError.html",
+          "hash": "nWam7YzbYBA8oTOkXB1bYvpU+rn51gfMnyfsCpznYNI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.ConnectionError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.ConnectionError.html",
+          "hash": "kT6lA0zmih+tzkk/CMHyys/w7m52DuTCLRNzxVsBzB0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.GatewayTimeoutError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.GatewayTimeoutError.html",
+          "hash": "Izq62k6UUldcbNGn0VsKsjvPzap+37rQ+eH2rOoo+M8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.InternalServerError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.InternalServerError.html",
+          "hash": "aeM6RS7T8Sr2YYppXMgC5+XrQBTE1WL3UEA8etay2qk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.InvalidRequestError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.InvalidRequestError.html",
+          "hash": "5rnwAYNWajiRfSJenbnCi3VeS7xFcLZqk3whaxPkJ/M="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.MethodNotAllowedError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.MethodNotAllowedError.html",
+          "hash": "9OGnTEYGYUqPr4zfL9f/HDF/vZ6YDvUULINbzPhdqgI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.NotFoundError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.NotFoundError.html",
+          "hash": "7eGqZllfKqKMHiVupd1HswMPSunvFzscXK8fsTWv0wc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.PaymentError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.PaymentError.html",
+          "hash": "tmzHcOZ2otJ5YESn/ru8TVZPuh8ovroiySHfd17lWD8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.ProxyError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.ProxyError.html",
+          "hash": "FsK+3rH6QyvzC+CHxMlvBrSgeBn0KNedT5VdVyPtDRs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.RateLimitError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.RateLimitError.html",
+          "hash": "/hYsdxn54qmaWRQe8U5gCWPX56aqP5+ftujgxk/9VmY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.RedirectError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.RedirectError.html",
+          "hash": "AY3ZXG5FomQ/B3xkWhJN/ABJl7Bb3sHgMVQ2zeBXla4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.RetryError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.RetryError.html",
+          "hash": "SKkmdH4UcJuk5dNvvuSYz8p9d5hKLjgXZ69Utz5PcK4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.ServiceUnavailableError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.ServiceUnavailableError.html",
+          "hash": "e4LnIiNPlZ11LZIoweWgEryqAeoTbpV6WwsXNo5Ei30="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.SslError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.SslError.html",
+          "hash": "xcGgzq/HrPEWLRShueVn8wrkzslTTH9FOQbQq12w3co="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.TimeoutError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.TimeoutError.html",
+          "hash": "iJqGHRojqyvyQoKDAZnZYHBDb2s/y8FceiVw2mALQpE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.UnauthorizedError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.UnauthorizedError.html",
+          "hash": "crGG6V2wTGntOCc9EkWAysYTqaNda/9FiimbKFmCMiY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.UnknownHttpError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.UnknownHttpError.html",
+          "hash": "UUAkGWiBVaMKwhUQIom0V0T+SpWQ9ArDqF2KJ2yBK/c="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.API.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.API.html",
+          "hash": "va94fS9HibMwvWxa7sL/9IQC71mQ2KpLOHZc1KVZ/6A="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.EasyPostError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.EasyPostError.html",
+          "hash": "pWXQb6pN4QStgNv1fYsJe3ugufX3AKIgWQOu7faoKOY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.ExternalApiError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.ExternalApiError.html",
+          "hash": "HDRbAmXwfcajLPZR0Il9oGel8q2s41+rZTSy7da7xrM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.EndOfPaginationError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.EndOfPaginationError.html",
+          "hash": "cr41vhJXWesgiRLnXByUHZbhLasJdKkyorZxO5G5QDE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.FilteringError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.FilteringError.html",
+          "hash": "YytvczRT85um0uVuNCbeFQl3CZBW8Qgvn/73u9c1hpI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.InvalidFunctionError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.InvalidFunctionError.html",
+          "hash": "iSx+Jic0UhVP3vYR+SQDpLeh4uuBrEwq4EjkY/REUAA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.InvalidObjectError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.InvalidObjectError.html",
+          "hash": "tJrxf7Q+kus0J6oQW/9yBJUQT2gIOtP6pB4o6KbNGZU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.InvalidParameterError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.InvalidParameterError.html",
+          "hash": "rJu7WJUvkF0wZ7ifjRWcZ0MAAlqpOYx1DZWguAaOtcw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.InvalidParameterPairError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.InvalidParameterPairError.html",
+          "hash": "oaJJRldw6p5vP2u4o8ToOHF/1ipG8rmeYN/tiTah76U="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.JsonDeserializationError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.JsonDeserializationError.html",
+          "hash": "st+HsZZ6xTJb5WQPI068qodBWKK/Sqgfz1ZkfDO1laI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.JsonError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.JsonError.html",
+          "hash": "6Mjkj4lJFuir3C0AtSlNzR+3j2jym3mQbP0aRlRGQFw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.JsonNoDataError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.JsonNoDataError.html",
+          "hash": "HDNo6chRG9dOmKGbaArU+di560vrF050tdWSDtE6XM4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.JsonSerializationError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.JsonSerializationError.html",
+          "hash": "6arDTdYmh0j5nj0joJpLShgewcQac0aok9wlu2XTrUg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.MissingParameterError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.MissingParameterError.html",
+          "hash": "mzrysKfqwmy4/aFMAZYBSTlKvv8jeGJmEsikUYk8F5k="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.MissingPropertyError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.MissingPropertyError.html",
+          "hash": "/JSKepO90hf2qza6oZmM3BwOJLDRpx66Dm9kZe2FK7E="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.SignatureVerificationError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.SignatureVerificationError.html",
+          "hash": "itSAWN5yVd8xjpaAE1cerabVj8P69QP6TiQzUjW3tn8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.ValidationError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.ValidationError.html",
+          "hash": "p9glKYe/Uli3JRJ1Huk5ezed0He0OscDhOkKwDpmYZA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.General.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.General.html",
+          "hash": "IR/6trT75OuLJaM/EOwCNpfrtLc2lw/3fgQ8ihNEIr8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Exceptions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Exceptions.html",
+          "hash": "+zfbaKcBqJupFMby99Z2QFhLaJ5o8cI2MoLbAPOZp/0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Hooks.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Hooks.html",
+          "hash": "U/RMWzuuHHfLJe+cEqjRrl9In/VYpQnWG43m6GVykc0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Http.Method.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Http.Method.html",
+          "hash": "EH6BdchI3YGRcgYkrcM5F8ZS3PGHn0DZg33qTsqT9dI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Http.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Http.html",
+          "hash": "HqMKb/HsNYOnBFuqqUmLA7ARECADMA3q9FHMsfi3mls="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Address.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Address.html",
+          "hash": "uP9g5TQzDqK3Ty0Ye4Hk4PcpNszWKI49bg37T7Ie4Tg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.AddressCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.AddressCollection.html",
+          "hash": "aF1WvNw5aT4sPKl1nHyY4ZBbIM8CRvV9BAlUjVAkog4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.AddressVerificationFieldError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.AddressVerificationFieldError.html",
+          "hash": "yATFFurA8pesGjGJ0f1EACe4PieOi44T+3MLSdF/CWc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.AiResults.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.AiResults.html",
+          "hash": "4wiZDQlYeFJ2OU6ZmC/ociiqsxB7vX5Te1/wS3LEsbY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ApiKey.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ApiKey.html",
+          "hash": "qiQjAIiYKbBmYggRjqKZGPh0HyP176CFsinB04u2D/w="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ApiKeyCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ApiKeyCollection.html",
+          "hash": "hpV3w5eaO9DLddIdFEcVgp8tLx65wCmrG9eLSDeeqjs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Batch.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Batch.html",
+          "hash": "rW/gGPIqd9FcZ+/2JTjHb9j5hrylL/WLt4xPXdIo2A8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.BatchCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.BatchCollection.html",
+          "hash": "51yn98QILQF7EmaOW4gDBgj4HtBna/z2NQcrMW5ilmY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.BatchShipment.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.BatchShipment.html",
+          "hash": "l2f5gffED7JZavcYdaVbdRDDXOGPlEZWazq/A1bq/Bw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Beta.PaymentRefund.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Beta.PaymentRefund.html",
+          "hash": "KlbOAEyaP+BlTawltPYfiesf4TtDMqWH4uvGb1YcCZ8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Beta.StatelessRate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Beta.StatelessRate.html",
+          "hash": "M7noZITRLl+1Z3QVzjZ2J8fWeuUxrnKVZrQHTUlKg8s="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Beta.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Beta.html",
+          "hash": "2c/hjOHFGrNmETG1hykt/92gWGTylqpgpRBLC1HW4kA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Brand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Brand.html",
+          "hash": "GDRVGKV7c0xQEzO50xowcUupbdmAN2IlF6FCvW7iHPk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Carrier.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Carrier.html",
+          "hash": "glDybyY9osBCbJ93ZIia4ieLDzWvid2ADAMmtP24miA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CarrierAccount.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CarrierAccount.html",
+          "hash": "ETC4bUWvh93A25sZPfNu45tUG32krgBLbetSQmQIvhQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CarrierAccountType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CarrierAccountType.html",
+          "hash": "r2MZTXHJpYftLrh+X8hPw8nXFszhfndaNcAGHVRobgs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CarrierDetail.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CarrierDetail.html",
+          "hash": "WPaZ/aVcrvWnR6cHNImrl7+w/BAwN/to+XoMptpFOtI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CarrierField.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CarrierField.html",
+          "hash": "6iuwKikLBSdulRSlH5at3u/oNwDzOQcDX/ODgQueWLg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CarrierFields.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CarrierFields.html",
+          "hash": "DLBpJLN3YIi3FIhKZRjudMyJj9KdZg1S8zK/1Clfe4Q="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CarrierMetadata.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CarrierMetadata.html",
+          "hash": "e0RkEwzTgKWDI8r0ZVxgfiR9Mo+VR5E5uMEjAExQa1s="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CarrierMetadataType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CarrierMetadataType.html",
+          "hash": "V4XnbKTbgj8VuNbX2raWIOAAwBOXSYXffCQ8+EdRrhg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CarrierType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CarrierType.html",
+          "hash": "xj/QrPuVri3127ViTd1W8Lh8lRiBjokW1+/lPQgAnmk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ChildUserCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ChildUserCollection.html",
+          "hash": "LoIY1G2AE6l0zpGedfVyXbcUSdKS/GoxESoqe2/f0DA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Claim.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Claim.html",
+          "hash": "PHZ4fBzlF4uhbf47O3z/XKaDF6NZtquEzt4E5RSq39o="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ClaimCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ClaimCollection.html",
+          "hash": "6s1L2ru+9/FeY6qo3iYD+YVarBYzRZw2Kwu5U7xqpYI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ClaimHistoryEntry.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ClaimHistoryEntry.html",
+          "hash": "zpV2oz/1NFQULxRZSTBx1/D9NFug8cJH/MG/+MC6E5Y="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ClaimPaymentMethod.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ClaimPaymentMethod.html",
+          "hash": "4yBeDMLeVSW9yE17/aCuaowJkkMF9ZWLOVq6Nsd3GoY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ClaimType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ClaimType.html",
+          "hash": "GlF2ZhgkOrlz+DNsPEfDKYj66PomY3KBNRkpo2bfu/Q="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CustomerPortalAccountLink.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CustomerPortalAccountLink.html",
+          "hash": "6XGfgADwetOqst/DXbyrKdhgeRpBh2HZbHE8nwAnXZ8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CustomsInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CustomsInfo.html",
+          "hash": "TbFTrNQHiJTbpm+ZYOhHOYVwMgJcaXmAYwulI/LgUls="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.CustomsItem.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.CustomsItem.html",
+          "hash": "sHeKD4VH8Wp9xrlYTQhehSuPI/CLDsRqkkFg6EB7ytk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.DeliveryDateForZipPairEstimate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.DeliveryDateForZipPairEstimate.html",
+          "hash": "TblFr4KuOZp5r7y4XW9XJ0uvtSJj8f54WJXyOh/KPRM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.EmbeddablesSession.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.EmbeddablesSession.html",
+          "hash": "bxuq6XUJmHeS9TWNLajlc0DCS/64rdIEZyHKP9nHrsw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.EndShipper.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.EndShipper.html",
+          "hash": "RfsyQNhxnp+ay7fd5ncrsOAAQe3wJgidvirhyob68kk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.EndShipperCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.EndShipperCollection.html",
+          "hash": "EE0++TSnSh1Ew/fgE+iozP3fthSaJT26aDupNyRQSJg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.EstimateDeliveryDateForZipPairResult.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.EstimateDeliveryDateForZipPairResult.html",
+          "hash": "zaZHBZbALglKroPGx8agYOHzWcB+B1bVSzpyIe9/QhU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Event.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Event.html",
+          "hash": "getvxcuMf9W2xGWJAIcgSJJ2uZ+8r/PlYrN+vhlCZDc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.EventCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.EventCollection.html",
+          "hash": "e5HVWdYqnZGEllEaoFpiIH9hRstzDVztWbZnWkAhnHU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Fee.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Fee.html",
+          "hash": "GhQJ8tIyTdJ9eaUfT+3Q/ilADhRb2LjPGulu9iX8iPI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.FieldError.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.FieldError.html",
+          "hash": "qVxS/Z+HJJO+7AIpi+R4MIuM3ExrNXSOv4GRDMCqDFQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Form.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Form.html",
+          "hash": "APuOvWYkcstsQ+zoERbmOCwHx9gAwHEMgQ97urVsojc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Insurance.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Insurance.html",
+          "hash": "L35H5opeMcvdp7O8B5q85rXklGBaFWpDuErK3ZQCB3I="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.InsuranceCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.InsuranceCollection.html",
+          "hash": "TdLBBg4P/GODEtxD4fbiuqT2yPs2fsc108CK5TyhBy4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.LumaInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.LumaInfo.html",
+          "hash": "ExIGkFhQBMbmcsMPUVkwUotE1L9nwQlKY9ggnFFBeUI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Message.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Message.html",
+          "hash": "6gJCsGwccjOW8u4cqbkh6MMejqqFpKVab7dEfXhBIbM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Options.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Options.html",
+          "hash": "QPIf5ZQ5or7shmIFc6af3D2EiTMHq2SOeiIT1c1fZh8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Order.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Order.html",
+          "hash": "ORHEWdxhdVqaBw6tOAb9B3CAcKCzLT8A2zubodNEIJE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Parcel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Parcel.html",
+          "hash": "jBVBoVfiHE0wEgQD4pswJPEpXnSVD+ZHmLl03HpZUi4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Payload.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Payload.html",
+          "hash": "I/lVhzA4Sl7emUaR0efC+Ld9f1PN2eoxOWzc3ThIS1s="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.PaymentMethod.Priority.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.PaymentMethod.Priority.html",
+          "hash": "A213m2lTwoCTaBZU5e94cJmS63mZjun5o8RJGYpowTA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.PaymentMethod.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.PaymentMethod.html",
+          "hash": "MiQRuNVO0VjTD5LmS90YCrkimhCJFaMOUdzWDvkKv8s="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.PaymentMethodType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.PaymentMethodType.html",
+          "hash": "sILVyW/69k+2J/XHuvqy8R3vR8neQ5j6A4SpzWnV/pA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.PaymentMethodsSummary.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.PaymentMethodsSummary.html",
+          "hash": "F4lPLyX0d6HYojk6UUly89wf6aNQYCiWvlL7jWlenI0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Pickup.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Pickup.html",
+          "hash": "+QBYCkgPO/a+q7i/NJ4b4B1wVj1f0JE30LIONSCdbQc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.PickupCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.PickupCollection.html",
+          "hash": "FfDETYqpjLf0UdtaGesyf/UEi2I77SJKubikKXxHfLY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.PickupRate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.PickupRate.html",
+          "hash": "0ial62hqgztVa89Ut8se7nLIvfoRZQRDTN/22uM/g4s="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.PostageLabel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.PostageLabel.html",
+          "hash": "D6MRTwdMFLlz2ndgboo92E3quk5YKppP4ju7apWD2Pg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.PredefinedPackage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.PredefinedPackage.html",
+          "hash": "mFW49nE7NfvmKn6t/4W9yfCUUeLRoUJHlp+FQdKKjIc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Rate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Rate.html",
+          "hash": "jRYjmV0D+eX9V3VepQVn+LYhQ2b4Rz8KVWGcgGKzzTo="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.RateWithEstimatedDeliveryDate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.RateWithEstimatedDeliveryDate.html",
+          "hash": "0DojP/JtN4VsdhpE8WZJrWgWhWkoRsHo3ZQfi3oNZVw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.RecommendShipDateForShipmentResult.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.RecommendShipDateForShipmentResult.html",
+          "hash": "LzGgSvPgI+YSCp/RvmZhVwYtQo4CUKwC9X70NLqN1WA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.RecommendShipDateForZipPairResult.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.RecommendShipDateForZipPairResult.html",
+          "hash": "qKwGbr+k57iMcqKsMyVJw1219lNuqEOpYGfTdiS6s50="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ReferralCustomer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ReferralCustomer.html",
+          "hash": "MPYOu5cEAfTbtx02iYQbJZ5QRxAqNg43EqS+PwFVEfs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ReferralCustomerCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ReferralCustomerCollection.html",
+          "hash": "R6ux9cEXawX42U2kzq1yFroGsDcGauty35LYySJaMyw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Refund.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Refund.html",
+          "hash": "yqbfIAsscEIlZsETMbOWnd4sVNBlr3ugISKR0M3+nIc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.RefundCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.RefundCollection.html",
+          "hash": "izjqNzW3tBMSzgEQLzG/0XjhOUrucmRihvkBJCEz1eU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Report.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Report.html",
+          "hash": "fw6SBZ3lTqjs9fdJ2HY8gs+YobGzTC946grONcEVqHI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ReportCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ReportCollection.html",
+          "hash": "L0HSfqSAHhlBQV86eLM0cKEzO0ZCm+uU5hl/mfv33ns="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ScanForm.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ScanForm.html",
+          "hash": "XvMm32wtxEK8LEQuNjCpvvQT5D0lANzMIMBzNAnleFg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ScanFormCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ScanFormCollection.html",
+          "hash": "RmBN7AubvGmGPEKxaR3ni9rO0rmSvoHt2kk/oa1UeN8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ServiceLevel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ServiceLevel.html",
+          "hash": "itmzxRek58zVkRJd4h0gz8oanoiXLQ8XS0LwAoDeRKo="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ShipDateForZipPairRecommendation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ShipDateForZipPairRecommendation.html",
+          "hash": "tWz/y9+DA2UyxCyj83sbvVVnmNCVs4n5hx5xhqvgI/0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Shipment.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Shipment.html",
+          "hash": "lfEhPvTAROgfSWgVeO0Bx08FeR0I9OBEFGHIY6QfROQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ShipmentCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ShipmentCollection.html",
+          "hash": "UD4lBPPuuaXwXv4lqnFn1u9u6xrViU2sxt9tHtr1XAs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.ShipmentOption.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.ShipmentOption.html",
+          "hash": "blCXTeoS4Y741ssnMTsFFi/W4nHngo640qBPHsHF/lw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.SmartRate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.SmartRate.html",
+          "hash": "LOraxPZAGvqg5SQfkGHcLvAkmCM1j0MqzgJ8lFejTHA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.SmartRateAccuracy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.SmartRateAccuracy.html",
+          "hash": "/GH+V/i0N+bApDRJj5gr0plzGOAOju2f4jRnYj/7fIk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.SortDirection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.SortDirection.html",
+          "hash": "NP57pz3yo5eEsvzpJPj/LRVioRf1B2kBmvpmNQ26iiQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.StripeClientSecret.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.StripeClientSecret.html",
+          "hash": "qIWZUro65uXExovhSqPoyXXVcNZ7pz64qcsg967mfW8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.SupportedFeature.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.SupportedFeature.html",
+          "hash": "5Sj7i/OseS2+H5/EfaMzrlZXUxgDn+y322JfDrnJRoA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.TaxIdentifier.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.TaxIdentifier.html",
+          "hash": "quFYrXQ7fXUe3QRhXwLNj74sAWn4Q4WBK/S/JFksz/8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.TimeInTransit.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.TimeInTransit.html",
+          "hash": "e0uFaZgKhg3yfy2IpONK1LOGyl9YWLH2tKjWvOU3Ht8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.TimeInTransitDetailsForDeliveryDateEstimate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.TimeInTransitDetailsForDeliveryDateEstimate.html",
+          "hash": "cjExgFkiQxBM+mX/AzyjDAyL/g8n7a3hlu6UuO/oUx4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.TimeInTransitDetailsForShipDateRecommendation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.TimeInTransitDetailsForShipDateRecommendation.html",
+          "hash": "lGVPm8FAgmfjBdNvhiZ6ri5n845smfS9rDHgBekCh1I="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Tracker.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Tracker.html",
+          "hash": "ahi2Klnv/A/WH4rYEp4ZXb5a1Cs5uclM5f/38WT20Ho="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.TrackerCollection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.TrackerCollection.html",
+          "hash": "EbK/eg37vzr/oF21CmuhQnYWfHnMK8GIJ0QqNxKh+Jk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.TrackingDetail.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.TrackingDetail.html",
+          "hash": "8Dz1Dpo1NRDEoMlSCdE/mdFYPCi5Pcvd794z3OUpUWs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.TrackingLocation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.TrackingLocation.html",
+          "hash": "+QyFl6KFZFJoZczbtzfo3pjmsnbBIG8xWLmYK/24F7E="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.User.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.User.html",
+          "hash": "2/1NbNO6hBZtgNYxMdXIaI+Q+vsftiiuJU+LWV9N/bk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Verification.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Verification.html",
+          "hash": "7OSvjltchPL2O658IK0EtPI2rczGIcwEKFRiuIPfYiw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.VerificationDetails.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.VerificationDetails.html",
+          "hash": "Y49GHN7m5lQaybyPWwwu5rK1xtmtjY4+B6CQD6dOKW8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Verifications.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Verifications.html",
+          "hash": "AdgZqTe1DMwEYTFWnOpWQI1dWqtjrrP2kehrTWi+/BU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.Webhook.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.Webhook.html",
+          "hash": "0iw+8yZzo5Lz6f/WIjwdxdlc6TmmjaV1zV6CaJs3ET4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.WebhookCustomHeader.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.WebhookCustomHeader.html",
+          "hash": "osUrrT6tc9FtbAvgNR7St+Lzhjc0GK1Mz/ZPWlgoBwk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.API.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.API.html",
+          "hash": "aUR3jc16tt0f1fIMi4GUGzmNBUOnvaWf5rlVumlgCVE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.Shared.PaginatedCollection-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.Shared.PaginatedCollection-1.html",
+          "hash": "0rgDNwU7XrxbClf2RFgG0vhEhA5OD+59tn90gsEyB+w="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Models.Shared.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Models.Shared.html",
+          "hash": "nJHyZ+hNWbKCB4gLZcyIg5fcL2i0H2tJIZkfq/UXoh4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.OnRequestExecutingEventArgs.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.OnRequestExecutingEventArgs.html",
+          "hash": "4G+pGHsYeOlukOS+9do4EjkK7KjfFaPcH20gYzM3wqM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.OnRequestResponseReceivedEventArgs.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.OnRequestResponseReceivedEventArgs.html",
+          "hash": "4UKBCA94AhdYpSfFTq5qRajDzmo1QqfugeJqpkFknic="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Address.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Address.All.html",
+          "hash": "bwYBW+yICkxuEn/f7lQaJrpMNWc/pzAa6fcF3sgbxdQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Address.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Address.Create.html",
+          "hash": "jzuCXroBZMcngVT1jwAPzc3df44VgkYUgc+Yj12oOw4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Address.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Address.html",
+          "hash": "Rn8hJg9vdTxUCfwxRMETpTB0FcQ/4VUUbVidkuP9+xg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.BaseAllParameters-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.BaseAllParameters-1.html",
+          "hash": "Es6rD5295CagLXhCg8eFpihDywS7NKe0Xv6PvP61Khc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.BaseParameters-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.BaseParameters-1.html",
+          "hash": "Mq2Uq5vmSH3SHarzoT0YK3y5ONetf3oCBkeSfvAKtRg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Batch.AddShipments.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Batch.AddShipments.html",
+          "hash": "N2a33EYrXjeZ9RRGnzIQrjdlKp317DYg2VWrIJbn7gA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Batch.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Batch.All.html",
+          "hash": "BwQV3ddK04NkR5cdkorIhigTtf4ov+ryRPIeviFd5rA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Batch.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Batch.Create.html",
+          "hash": "movG8fCNgcmV77wBi0Zd+DZsuBZ/GUmclKLpucsElyw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Batch.GenerateLabel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Batch.GenerateLabel.html",
+          "hash": "giaI5PfW8RbS3IZXf/wj3sEKUo3z+Q6fOrR5qxouJvU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Batch.GenerateScanForm.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Batch.GenerateScanForm.html",
+          "hash": "kjHD2dNzbTcSprU7IvwZ24lD0Xe119XM+Yhmi0S1epc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Batch.RemoveShipments.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Batch.RemoveShipments.html",
+          "hash": "qf2jzQ9CS8URxyF3RBWVuBSS6amXHTrCmpoD7irYnOI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Batch.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Batch.html",
+          "hash": "eVe8lDQmN36t23j3Uq5L58R8cediRoemPe48aZ8Zb98="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Beta.Rate.Retrieve.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Beta.Rate.Retrieve.html",
+          "hash": "TPudz0bmMuSq7xwFLyPVU2jSkvZe3IEB4XBACjOrBQU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Beta.Rate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Beta.Rate.html",
+          "hash": "BnSXYIBxoux6SfwVuj2O0qlHaWisk9YInqIWUjpi1lA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.ACreate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.ACreate.html",
+          "hash": "0eB8UA8hXodZICNQchnKLiQgqCtc3jVqQDEYXGRovWA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.AUpdate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.AUpdate.html",
+          "hash": "16QRsU+KOwJnNXbaIDhxTw5k8dFAHdhEVe0FrsXIkp4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.Create.html",
+          "hash": "NcRHvLLG7OPiTogCqxEEfYPcCrz/sm8keVYNiRuKzrI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateFedEx.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateFedEx.html",
+          "hash": "tXhxx42GQ77LhoEoldudzGmOKqTrOxcVmdERfma3tno="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateFedExSmartPost.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateFedExSmartPost.html",
+          "hash": "lH4ZNIpsh47TyK4R+dNQ5DIyEnZX3Qe4tZFsXh0hnJ0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateOauth.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateOauth.html",
+          "hash": "BG9NzF2Pe7eLDhezE7BtM3iNxbNuNfH4pCP5+SULTfg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateUps.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateUps.html",
+          "hash": "5Saa/BPblNAi6SpvQ4+k355lyHS3MFPrUMfUxfA3tQo="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateUpsMailInnovations.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateUpsMailInnovations.html",
+          "hash": "74TPMIrs6fwlC/bKxd+/fYcKG75w9ZgpYCJ9SfViLiI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateUpsSurePost.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.CreateUpsSurePost.html",
+          "hash": "v9FrdXKTEW8ADZThnSJEBYJzj4hW6Rm3zU0SoqpKqWs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.Update.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.Update.html",
+          "hash": "OPiV4C1HJQ45WnfgF5Fh7eNsl3jbnl21TSck2NRLq+U="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.UpdateUps.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.UpdateUps.html",
+          "hash": "edJT7sPQ/fCIeeISVrvP1FWMNlmBiy54Irbk7yMBiSU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.UpdateUpsMailInnovations.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.UpdateUpsMailInnovations.html",
+          "hash": "I5IatKCd456iVbqdpqYS4ufZLqb87HLIH9egc8yto2Y="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.UpdateUpsSurePost.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.UpdateUpsSurePost.html",
+          "hash": "G10VEAsLPBYVjnlv8Cm7wWQBbXOssm/4PftyAm+OqKc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierAccount.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierAccount.html",
+          "hash": "0aAiiaR5QZOF9GABeCVsNkopdE+2zULZ9MmokmeySzg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierMetadata.Retrieve.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierMetadata.Retrieve.html",
+          "hash": "rERPYLoNAaT17k0CpnDl85dYFhRAa72bqYDa/k5bmLY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CarrierMetadata.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CarrierMetadata.html",
+          "hash": "MMUP5x/ov1z07xHuERUAQgBXgmr3KTYIo86/x4c3oG8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Claim.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Claim.All.html",
+          "hash": "yRPsd+VeTaWCnyIaAIIJ1xPR/9byd+wEzd/SU8zzaYw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Claim.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Claim.Create.html",
+          "hash": "C+C5kQM8X9cs2Lz68FtTDXSPxk+H5oN1s44wYXK5ak8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Claim.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Claim.html",
+          "hash": "l2qOfHn/6vtfG4aMtbagg7pBssRYw9Fw0Sz1W93/CW4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CustomerPortal.CreateAccountLink.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CustomerPortal.CreateAccountLink.html",
+          "hash": "2tIZV5EKctE0sMs23Mf8GQlJAwCp+BxqsS45GkaMMlA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CustomerPortal.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CustomerPortal.html",
+          "hash": "taYbrfK6V0SiyVn1b0h/NoPgo8We2ffGPkpJGSHlC6M="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CustomsInfo.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CustomsInfo.Create.html",
+          "hash": "QOwSh1JThzVDmEjCa9EWUEi7vyroaykFw6dWFBDsinc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CustomsInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CustomsInfo.html",
+          "hash": "BjOV2QOeho/m9f5fJZXKsHhcSvnUp4pYd7dIVsRedKs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CustomsItem.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CustomsItem.Create.html",
+          "hash": "ewcnOvl/geOWSpDbOwJI/yDajjTlm4AxzZFDzP9pzIY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.CustomsItem.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.CustomsItem.html",
+          "hash": "K67Y7Gz3GRKcM/w+2nrkwM0KxVFJU0pFwfbZRYdTyDQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Embeddable.CreateSession.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Embeddable.CreateSession.html",
+          "hash": "qCabZGPINwup03KYGdgiZCTDEBNIxd8gCCKz+77MPkw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Embeddable.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Embeddable.html",
+          "hash": "fhfVONFpKPuyBpqmaOGQu9tq8TvSg6Qbi2bqp9CL53M="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.EndShipper.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.EndShipper.All.html",
+          "hash": "CAHX7EPrZPwsYrx3+fThg3xmPoOVO3Q9sJ4DgVbHPDU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.EndShipper.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.EndShipper.Create.html",
+          "hash": "/1Hzn7HkCLPYWE1ChNBQb4TifsPJ4mEm0W3/4VXlaFw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.EndShipper.Update.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.EndShipper.Update.html",
+          "hash": "HiIPqzC+0bLhanmQBbzPDfR0frnDX2e84S+4VV3WyiI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.EndShipper.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.EndShipper.html",
+          "hash": "2KlbzkZZ6AGnH7CDXr0XLXJPYD3A0As9M4WD1oojcyo="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Event.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Event.All.html",
+          "hash": "Daym4RyI1Ci8ittLJ238CWIJxbYIn/b25O5gItnm2bo="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Event.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Event.html",
+          "hash": "6T3BZ/gXGhDKoAJ2g3dIaVZledHwAkW/2PNAflgcaqg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IAddressParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IAddressParameter.html",
+          "hash": "cQOy13IXDuORYnfuqLboYo6LZF6/bQ4Gxm2Abx23xeg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IBaseParameters.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IBaseParameters.html",
+          "hash": "kXDmxt4MhArStisjwCrd+E1BkTyQ715I7u9Oj97KfI8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IBatchParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IBatchParameter.html",
+          "hash": "gvsko57XeOlBL99a06YtKPtTHba4w2UVOQRPJmQJS/c="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ICarrierAccountParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ICarrierAccountParameter.html",
+          "hash": "Bfv+yyAr10TJCzEQ2IEKYX6klYtjqwtDraKJ72mtPx4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IClaimParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IClaimParameter.html",
+          "hash": "dwih8gVOxyWh//VGCPdU3sY+MdjytjFJfOcd2Q95Rs8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ICustomsInfoParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ICustomsInfoParameter.html",
+          "hash": "Qs9OXJLxA9/vbRuAljuIEYBqf47Jynt31iUu2W8aoPM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ICustomsItemParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ICustomsItemParameter.html",
+          "hash": "TLLdMgt1/5olAWBkEg20vTl9xtGTJyoDx0x74i78vD4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IEndShipperParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IEndShipperParameter.html",
+          "hash": "bStipfaDFZ8uZk8zOkMGcI2lcSQ+nm4O8Glxy/oCZnU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IInsuranceParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IInsuranceParameter.html",
+          "hash": "RnzR+ih5vEKLKD95onaXFRy9Vaxh9k6dkiPIlKMMjuY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IOrderParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IOrderParameter.html",
+          "hash": "9meq8FCtn4sgnNeED5YWoAa1PQIO45HqOtJn5jZ3BkM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IParameter.html",
+          "hash": "NqNX47Af0/Y3evjFGF/ddYgFEz18Tw9/Z9N7eDp7bxk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IParcelParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IParcelParameter.html",
+          "hash": "1jjnSnORLjnoHcsBt8Y6kI17fpvse/CpS1OIH4Z6Ybo="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IPickupParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IPickupParameter.html",
+          "hash": "V/sO0e8fx286tbJs3/tnJPCF10c2675zYaWblH5Q5VU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IReferralCustomerParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IReferralCustomerParameter.html",
+          "hash": "jsfUsYtOb2KKV+8UDZUPCvAZmUA0+bcbXCsRkrq5fl8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IRefundParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IRefundParameter.html",
+          "hash": "CWbJt2G7Eam3Fns5z/VSD9D3/xocFzf5t4mC1LUDqvY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IReportParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IReportParameter.html",
+          "hash": "HO9IIMOZra2qgM6ga3iSnMcY623PVqymQYkRm1miXfk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IScanFormParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IScanFormParameter.html",
+          "hash": "/dvm9aYbAsGPMgaCafq7h7DPxnU0LF/WjZieKcOg0E8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IShipmentParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IShipmentParameter.html",
+          "hash": "V1c5qOt6IfWt2DvqBkpC5pWt4Fsu1RzFHW6qrF5b9pY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ITaxIdentifierParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ITaxIdentifierParameter.html",
+          "hash": "y0pclYjddS7rJI0SxjC7GrRfj4YdrdLAx+X3H0Vgilo="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ITrackerParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ITrackerParameter.html",
+          "hash": "sr6PkoK2Da+pzZGsmRyWmQJOLgiLpbDpik0NAr1F9Nw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IUserParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IUserParameter.html",
+          "hash": "Hrlph1ZZlXbuQvZBfStRrbRQ5MU8tICxhLl/4XUqmKQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.IWebhookParameter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.IWebhookParameter.html",
+          "hash": "QtwtKDITw+fgPvUyVwEuKJm1dHij4JNWqe41V6Jmmac="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Insurance.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Insurance.All.html",
+          "hash": "eASo6TI1K2L3lZi/1ttDEhfTS51m9l9ijPInWEWIrws="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Insurance.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Insurance.Create.html",
+          "hash": "Fs10up8BmAQggzSV0j8FW2bVnKbfCM454mvH15qs66o="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Insurance.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Insurance.html",
+          "hash": "MD0KSM7MGhJLZbTj1NdMVVFFYCKcRyvjPbDrCtb5ZY8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Luma.Buy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Luma.Buy.html",
+          "hash": "K8HvOwzkp214QQY7rkWzjZwXCcYrS1KApeKz4g1bp9M="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Luma.CreateAndBuy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Luma.CreateAndBuy.html",
+          "hash": "tWyn7BZ5goJ1pkBUmd3KDm55ZUXL4IQwHhc7nD1YiV0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Luma.GetPromise.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Luma.GetPromise.html",
+          "hash": "ukV65327Y78Tv4KS9qrAxPpxxfSuUGagjdIvqU3QqLQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Luma.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Luma.html",
+          "hash": "dpRO2ZGIanImv42B/nM1750MdDi4IytGcfPSa9RS8Js="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Order.Buy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Order.Buy.html",
+          "hash": "71yTPhsWOhUfAn3EMdNMTRm9ckLSiyZ1RxIpB85dP7o="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Order.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Order.Create.html",
+          "hash": "cBrMhyG3+TVso0Ec4UoZPQc0kXNYQ3/Osvm35GdvbTU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Order.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Order.html",
+          "hash": "GRRMVsiqcpB22/1OWjuQ8SErPuKj2yIJpi8OOeYt7Zs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Parcel.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Parcel.Create.html",
+          "hash": "TNuamDpbZ+NFzcXNPWccwwLnz3pvSFlzQuPPje4O8gk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Parcel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Parcel.html",
+          "hash": "tO4ZsEF6moekm30KPxhYctFlzMgBKqaCmDpOz2hCpNA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Pickup.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Pickup.All.html",
+          "hash": "5PnOsILWoZPJU4r8puzU0idGSvbZec0/YxpZuZByEdg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Pickup.Buy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Pickup.Buy.html",
+          "hash": "FLJ8hfypTnHtGaqfCsWw1lJJT+iLtj6QG7l0uPmYTio="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Pickup.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Pickup.Create.html",
+          "hash": "4hjshXcCIJuiVnQbf0zgsqPU4AfdFOz8hPYOmHsqZzU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Pickup.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Pickup.html",
+          "hash": "FW9dedmAgKDBK/XK3kdX5bxV1jHdhfFASlWW9Jm3iBs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ReferralCustomer.AddPaymentMethod.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ReferralCustomer.AddPaymentMethod.html",
+          "hash": "4GEFV+Wtr9qT+exmcQNQO3D3vQTx4DzAt8Q97Cr0sus="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ReferralCustomer.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ReferralCustomer.All.html",
+          "hash": "DFJ1Qc9eS7t2fXf/4L7v70EHcEZZdlFUeyQfKYv42ok="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ReferralCustomer.CreateReferralCustomer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ReferralCustomer.CreateReferralCustomer.html",
+          "hash": "8NHmSOyMNuWpspzuz6GMaLEH50maS2Yl+Epl4pN5II8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ReferralCustomer.RefundByAmount.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ReferralCustomer.RefundByAmount.html",
+          "hash": "A5ITzPFyzcM+vc1T+60rPIBxhHuAx/meyJ9jw3DkmDU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ReferralCustomer.RefundByPaymentLog.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ReferralCustomer.RefundByPaymentLog.html",
+          "hash": "InFhdX7lDNuvSqqvHkNWzmaXnJDnRr4VByxTp/S0UkI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ReferralCustomer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ReferralCustomer.html",
+          "hash": "C5xUkYnAQOXjKQMxwQW5knO/9WxJMXz/mB5wCQl3He8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Refund.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Refund.All.html",
+          "hash": "Q8nQxEmis1l2uySx5e8FuODM+S5nuSRXDdaHUchU+E4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Refund.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Refund.Create.html",
+          "hash": "omDvaCZU/u8BBI4iO3gelCqz09kS2KqyqhSUi9fH6hI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Refund.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Refund.html",
+          "hash": "Hwh0Hp3whrSyrnGUHsDPObKvhgjSgvVaeKg4jNbjLmE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Report.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Report.All.html",
+          "hash": "F10EvPy4Cq8uk02WT/Oy5wq5RCyriQ7gjmSG81OqZOE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Report.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Report.Create.html",
+          "hash": "PpN8mpvwmyBaiJw5coixi3t6uk5jMjOw0HrcljdxrKk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Report.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Report.html",
+          "hash": "ndFI81/dBtpawxBf1eGe0V/jUZmyOEKaShzTXmo+vP4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ScanForm.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ScanForm.All.html",
+          "hash": "IzePtpOI2PnCYTbVcipw6m3gb94CqXZQ5gUmePFzUus="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ScanForm.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ScanForm.Create.html",
+          "hash": "3VewWjFJD6kgYJG+YhnwTrT0mBsVN9VcXYNknYwlm/8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.ScanForm.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.ScanForm.html",
+          "hash": "HUEuUplax2DPDSmQZLx/7c6Mmnnnnc4lV3euF254gyQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Shipment.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Shipment.All.html",
+          "hash": "iawFJlt4TZIOYjupaVjINEY17S6mUudjA8hICvD/e+Q="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Shipment.Buy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Shipment.Buy.html",
+          "hash": "gIiLSXVIvpobSuaSrI04IMVoDQaLqCHZYKVPBZE+Yhk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Shipment.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Shipment.Create.html",
+          "hash": "0tDMK23CQizt8bHkM+1nHG0KK8mc7FC68aSQF23j6wg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Shipment.GenerateForm.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Shipment.GenerateForm.html",
+          "hash": "MfMvf08GII/agjOOCAxJvTdcR7labgaXngpjCa7SnrU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Shipment.GenerateLabel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Shipment.GenerateLabel.html",
+          "hash": "9OxtYQ3JXtFAi8jR6q0aAGQuACT8evFgVA/MlZyqHgc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Shipment.Insure.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Shipment.Insure.html",
+          "hash": "Zfspu2rC+4Soe5NXmFyTzFQy0NG3jWYYLADgKwEf3WM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Shipment.RegenerateRates.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Shipment.RegenerateRates.html",
+          "hash": "Ypr6E/p4Bixr6+k8BAecqz1YAjYIeK6GjpezH2YbiS8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Shipment.RetrieveEstimatedDeliveryDate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Shipment.RetrieveEstimatedDeliveryDate.html",
+          "hash": "SmhRAJq6vY7ZzLI8OqkQh213MCQ5YXI3VO0rAZ4ClAE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Shipment.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Shipment.html",
+          "hash": "QNWtkHLebU92PiWRsp9rj+2Hq8meRV94faKglzaJrpM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.SmartRate.EstimateDeliveryDateForZipPair.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.SmartRate.EstimateDeliveryDateForZipPair.html",
+          "hash": "wo5Nq76v0YuYKTHSV5r5TJiFCXLn0C6lkxyLoThC+8o="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.SmartRate.RecommendShipDateForZipPair.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.SmartRate.RecommendShipDateForZipPair.html",
+          "hash": "VoM3HfKqC/9xdssDhmCfxQJFKhnTCHUOaZv+Qtyrx/0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.SmartRate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.SmartRate.html",
+          "hash": "bctWU9QLEY/aQ8oe5gPLZqvYr/J9TtmBOaiZC1jYlDU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.TaxIdentifier.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.TaxIdentifier.Create.html",
+          "hash": "cvekL8U3MwwFnJkWDF0KuGbbacsyjSxhUsp1Jpc4GRY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.TaxIdentifier.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.TaxIdentifier.html",
+          "hash": "7BxftY3You/DRemdL8nC0X2RpHLaMNkqPKosBGFhLfY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Tracker.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Tracker.All.html",
+          "hash": "4meNT5AWxDhAOG7SEbOf+J4crfWAp/q1Elu/X+kqIy8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Tracker.Batch.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Tracker.Batch.html",
+          "hash": "SDMcQgOskIrcBjDrqSUg24SlpKBpdROa5T+/MLtS680="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Tracker.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Tracker.Create.html",
+          "hash": "h25GNuzIBEk/GboE4/5SJ8AXmczgoz0UxEnloHX3rKE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Tracker.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Tracker.html",
+          "hash": "MGO8z4qXwqKgnGu4OQgTVrp8Q3YyxqlCV0tS96/05nc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.User.AllChildren.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.User.AllChildren.html",
+          "hash": "qm+U1dN7MCeYdkYT3JnbVgyio15v60gIxZ3pwcF/ivQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.User.CreateChild.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.User.CreateChild.html",
+          "hash": "/Qx9pJk6x22yhzkunVjmRR412Vl/xhDz13UnuiVEMzA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.User.Update.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.User.Update.html",
+          "hash": "1K0c5RJFaHNkg/L1DMCfBh9DDCQTcltzWiYiWC+nQ/o="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.User.UpdateBrand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.User.UpdateBrand.html",
+          "hash": "AQP4Zhd4oVaoFSdOk5bf7S6mzfNWxP0xcgld4Wkch5o="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.User.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.User.html",
+          "hash": "FG1A1sigFP1oexbxKm+RfjzuN4ocaf+ZTxFXnqH8/jg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Webhook.All.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Webhook.All.html",
+          "hash": "8LGkuDO3NMXvOdEXo53zgGs0Mo5dxhf3U7hJH3PkEjs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Webhook.Create.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Webhook.Create.html",
+          "hash": "Pf2wVZo8UJkGo4zdQxqbdGN7/G399RY4aS7iBkjnAFI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Webhook.Update.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Webhook.Update.html",
+          "hash": "KA/FIhj2u9fl1Wr7UyD5bb1iaTQZ00pURnXzxW0UvEI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.Webhook.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.Webhook.html",
+          "hash": "+kXwG1K6zng7so/9bRj+FQYZnKP5bseIYq0e0I5T4AY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Parameters.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Parameters.html",
+          "hash": "IO8UMKlRHCBUieb3OqSWFecHE/ibZykaFFU+b10GCkw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.AddressService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.AddressService.html",
+          "hash": "8ZVNKjgPccvI7cSwZXsbqOlhH5gIT7aCPpWaHmkC4rw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.ApiKeyService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.ApiKeyService.html",
+          "hash": "W1lkXebsaGbHQqoRde6ixQBgIMbwZZgIv5EB+KYuANY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.BatchService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.BatchService.html",
+          "hash": "YxPni2Y6YgTYfc7SzKM/wA7QtfncpJs5b8OCGJa/t/g="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.Beta.RateService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.Beta.RateService.html",
+          "hash": "WJMJhQp7fLY6mzbFQ7wDTpOiyzOTTt0xaOkcI8Om+FY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.Beta.ReferralCustomerService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.Beta.ReferralCustomerService.html",
+          "hash": "KOrGB30AHJj2Z6XXgQ50arZZ7F9NGFpaWpVN6KQdsE8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.Beta.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.Beta.html",
+          "hash": "cJahxbe01EtFkdMH6chprzvA6ZtkLC3j8hZAwD8/z4E="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.BillingService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.BillingService.html",
+          "hash": "WSXQr82wDW6vXsXp36MdlXBS0odZu20EvIbrej7Qa/o="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.CarrierAccountService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.CarrierAccountService.html",
+          "hash": "YgUNUNFYSwBdEeazrTMr3vEpKr4vxZ5OjzbNxc4E/dQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.CarrierMetadataService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.CarrierMetadataService.html",
+          "hash": "56D+9akJCSebiklZY4zGpAxg0BdyWLNnvhdVvV6saK8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.CarrierTypeService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.CarrierTypeService.html",
+          "hash": "ykR/dnyqpShYCLFNPJjhUXz4++Lh1ih2X3XR8x3gK0o="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.ClaimService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.ClaimService.html",
+          "hash": "tKViO0wJcgOrHRaJ3tqX9PYQ0BzHnGUl659rgKJbKo8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.CustomerPortalService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.CustomerPortalService.html",
+          "hash": "8TnU0J9MXfdTdUAcYwD23SNSMWaAoUdovsqh5788DiM="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.CustomsInfoService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.CustomsInfoService.html",
+          "hash": "EW2IQQ8bTMx2HHhGl3nreIejKSRPZ6PRmxbMpd5lvVA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.CustomsItemService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.CustomsItemService.html",
+          "hash": "ZB1mRZsbiiZCJuQ0Odio0az9GIfJPH6cM3JNdTr4zHY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.EmbeddableService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.EmbeddableService.html",
+          "hash": "Ll8t30O/bVAcar2E3f8TFbbX1jncS0DHRO47C6GpdOE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.EndShipperService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.EndShipperService.html",
+          "hash": "FLnF5hlx1d02frn9Xmux98aRrwkYnPoeC/J/Yf38qWs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.EventService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.EventService.html",
+          "hash": "6hu+20lFHgxVNQTwH3e35BKFn8AhrgN0gxs8XYE9cXI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.InsuranceService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.InsuranceService.html",
+          "hash": "581MB578HIlr2miKewxxEK4V/18psG9VILuturWJ1F0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.LumaService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.LumaService.html",
+          "hash": "tgLbvgYcRzyI4fiyx5zBtYBsUR3ZuO/C5ZXlhnxwO6c="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.OrderService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.OrderService.html",
+          "hash": "I/mh2TgnaiTTXgesQn8fFH26Ajyfr6+LEoAlU05OaFI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.ParcelService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.ParcelService.html",
+          "hash": "2PGXeyWONodVSpyhjjdJAhuMnJiOIc2p+zsnATkz7us="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.PickupService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.PickupService.html",
+          "hash": "YPM5DPgGVoD+sM4oCIS5Yo219wMdqqLJCgG08pYSKvY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.RateService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.RateService.html",
+          "hash": "33Mdi0J1EwIbueED8jush/YFwItYA3x36uQIY/RkV+U="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.ReferralCustomerService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.ReferralCustomerService.html",
+          "hash": "arss0HFjyAHyXUO50EA8PJAreCkUztDQj5VJrKyZpAE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.RefundService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.RefundService.html",
+          "hash": "gbadnPayW3Q+zHDHUSFCF3t6PJPH/Ljq+r398+XuhVg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.ReportService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.ReportService.html",
+          "hash": "1wsTDpn0OhUkJqOvBzQzfVoAqZE3iOx6BLONuciULik="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.ScanFormService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.ScanFormService.html",
+          "hash": "aPC6UXK+D6u63xklHwz4JiUSGO13Avrp/OWV2SpGXYk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.ShipmentService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.ShipmentService.html",
+          "hash": "kuh+JZAI9fQ+yVR/ozfKIanN3zUbDouYM+wSxvuAZis="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.SmartRateService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.SmartRateService.html",
+          "hash": "nDf6ZRY3i7pUYG9Jyqmljdl9ap3SfNDh/yhDvkqBBzc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.TrackerService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.TrackerService.html",
+          "hash": "YWide8TSPxweBfeZWSz4+rAMWk77HUkPXAKtRBcJiS8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.UserService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.UserService.html",
+          "hash": "Sbzy6+thTQQsiAZPLQ53t7v4B7G+oJl7CXsS/iWt+io="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.WebhookService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.WebhookService.html",
+          "hash": "527otQs+DMDlXvVyLmFBkwweDHWUO2UOwRYXank09os="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Services.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Services.html",
+          "hash": "HxcR+9Wmu7lQzXCF3+91kr+z7XJ8HwzKBwmvD88LfkE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Cryptography.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Cryptography.html",
+          "hash": "ij4upRym9bG9Rew4T5RgZYZQi11KtiQ4N1t0CLTXpJY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.BaseCustomAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.BaseCustomAttribute.html",
+          "hash": "6Bpk7cu/uTkbha/CNKutFGnigKzkcvQEzxmEuEWCJs4="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.DependentStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.DependentStatus.html",
+          "hash": "2h1w213BMKSuj3khoY28jPB6ISLeeU9P4NIRPF4DRD8="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.IndependentStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.IndependentStatus.html",
+          "hash": "LlWfQr8phQvhxnC6mDWVXiKk0PfKFijc1E29bFQvg3A="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.Necessity.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.Necessity.html",
+          "hash": "Id5mf+TGj+Cd/BjvDsiR4dFYA1CzFTgFc09GikcTZyk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.NestedRequestParameterAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.NestedRequestParameterAttribute.html",
+          "hash": "glw9O7GHBd9MnaGMONidyFmoOLRmcKTwJrEjWMPwYVg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.NestedRequestParameterDependentsAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.NestedRequestParameterDependentsAttribute.html",
+          "hash": "Iq90XTsF2SNBGFeLUWf7oDgcZHMJERS8YF/L7Q1qGRw="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.RequestParameterAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.RequestParameterAttribute.html",
+          "hash": "0+isYsDR7zVS63WUCi+OJ6K2QqmEIL2QSYCabe1nMHY="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.RequestParameterDependentsAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.RequestParameterDependentsAttribute.html",
+          "hash": "jZP7Vu/65GtCwJTWs+MhouOlGbZqgh+eJQKTUHBPWso="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.TopLevelRequestParameterAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.TopLevelRequestParameterAttribute.html",
+          "hash": "2MJFWeiap2B3DhZZaygHI1aYWXc2stcrqNN0b0lQSYA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.TopLevelRequestParameterDependentsAttribute.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.TopLevelRequestParameterDependentsAttribute.html",
+          "hash": "b7Aa/rXJukP/3UON/WG7OxfqitnBpIp5/u9DD7pdOQQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Attributes.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Attributes.html",
+          "hash": "6UsCa7phvYzOaXij1PofJOBPOZpnIjeQGVzO6nTRqao="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Enum.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Enum.html",
+          "hash": "RuPJkea68Dwcy0JrirKmYz+141ftSJoDTpfHLY6Qj5I="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Extensions.Dictionaries.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Extensions.Dictionaries.html",
+          "hash": "XszmqNe1SH2KzXVyUxM+M0rvvVeICgCuFABDXxnA0Rk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Extensions.Enumerables.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Extensions.Enumerables.html",
+          "hash": "EOqAlMJZsH/HUT1hVyHrKekuwtCS3uPgI9DcyM8U5CU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Extensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Extensions.html",
+          "hash": "BGR9zr5P1UYGAFSy1U5nxtumWNnVfsiz8BLMeBtMGCU="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.IEnum.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.IEnum.html",
+          "hash": "ER/jrboHFcNTXeMRrg+Xs3xJmDAvmHklBxekMwpTYmI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.Objects.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.Objects.html",
+          "hash": "o+mAEYu3HCYsbCZmOYljTWMJs/c8xSxM9oFCynjo0xc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.ValueEnum.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.ValueEnum.html",
+          "hash": "PVt0a3ai+tvazRxiR1x3q7rlDvqPq9CdKUoc0FM5ang="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Internal.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Internal.html",
+          "hash": "oVVc2qoJ8xBRzZYtbRyXWiT/TYTys9zZ8kpFq0qltg0="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.Rates.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.Rates.html",
+          "hash": "eshrCKc+UFOJLyPt8QSVEAsDzUFmupMlXRCxPPlqzus="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.Utilities.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.Utilities.html",
+          "hash": "j2l+b6KxSzgGtnbMjI9zC29CB4uudNNcxafd+CnbD6Q="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost._base.ApiVersion.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost._base.ApiVersion.html",
+          "hash": "aedymA0CI5+Ebu8vXOqtMibEIQEnbKHeVEnI9MTclHI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost._base.EasyPostClient.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost._base.EasyPostClient.html",
+          "hash": "Cc0xMd1cP2zLYT3AAKK8HVjBgahsx0FeA4T3n9v4nIE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost._base.EasyPostObject.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost._base.EasyPostObject.html",
+          "hash": "R9liH9FdtN07ew/TwYyHrvFt3xQfTu7NrCzzOww75wc="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost._base.EasyPostService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost._base.EasyPostService.html",
+          "hash": "aCANC+PV+bkw9Nx0yeNXFgkvmEzKrqwdLjHpshKvfMs="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost._base.EphemeralEasyPostObject.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost._base.EphemeralEasyPostObject.html",
+          "hash": "AUlfG5RvIP65DhXcj7a9Wq3C8F3XDY3tgPGhDT8XR3o="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost._base.IEasyPostObject.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost._base.IEasyPostObject.html",
+          "hash": "s5W/tb4of2jH3Oi2NSGzVsysyMHdGNPaWIrWlIxoB5U="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost._base.IEasyPostService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost._base.IEasyPostService.html",
+          "hash": "4sw8UCSXtekBIk0gzP1stuaqAx6jBJruE8ldALnysEA="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost._base.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost._base.html",
+          "hash": "5FOY7x8H84F0+Gfy0VgntQEVYDuQowbWko4MMNaV/7I="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/EasyPost.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/EasyPost.html",
+          "hash": "oV+akZIWv7jrQv9Rm92XYRZxTLPwDOZBpkCFpqBUEBI="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "api/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "api/index.html",
+          "hash": "z/6DxJkLT9NLHPBNHGMKQdLHsvHLMNNyE6UfBYHADyk="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html",
+          "hash": "Rt1GFdmc003q5DXu3XjggtWoTO7ont5JTM5zftO8Z7Y="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/intro.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/intro.html",
+          "hash": "c15wvqSoj0OiC5f7j2kDGk3qYVBlNvnMUQUh9cXxtCQ="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "articles/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "articles/toc.html",
+          "hash": "+FPCLcvmNhVb9VLasYr6Tnep0PZtIA6V/UOJ0u+1RmE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html",
+          "hash": "mNgFedjIbDR4XOeStWPr+qcd73M6/3XFsvTgjXcs7FE="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html",
+          "hash": "aVe9U1RxWP3P5E5X/x2rL8jCuFlqix3bHKxtkjZ3zxg="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    }
+  ],
+  "incremental_info": [
+    {
+      "status": {
+        "can_incremental": false,
+        "details": "Cannot build incrementally because last build info is missing.",
+        "incrementalPhase": "build",
+        "total_file_count": 0,
+        "skipped_file_count": 0,
+        "full_build_reason_code": "NoAvailableBuildCache"
+      },
+      "processors": {
+        "ConceptualDocumentProcessor": {
+          "can_incremental": false,
+          "incrementalPhase": "build",
+          "total_file_count": 3,
+          "skipped_file_count": 0
+        },
+        "ManagedReferenceDocumentProcessor": {
+          "can_incremental": false,
+          "incrementalPhase": "build",
+          "total_file_count": 337,
+          "skipped_file_count": 0
+        },
+        "TocDocumentProcessor": {
+          "can_incremental": false,
+          "details": "Processor TocDocumentProcessor cannot support incremental build because the processor doesn't implement ISupportIncrementalDocumentProcessor interface.",
+          "incrementalPhase": "build",
+          "total_file_count": 0,
+          "skipped_file_count": 0
+        }
+      }
+    },
+    {
+      "status": {
+        "can_incremental": false,
+        "details": "Cannot support incremental post processing, the reason is: last post processor info is null.",
+        "incrementalPhase": "postProcessing",
+        "total_file_count": 0,
+        "skipped_file_count": 0
+      },
+      "processors": {}
+    }
+  ],
+  "version_info": {},
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
